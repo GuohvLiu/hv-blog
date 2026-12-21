@@ -1,15 +1,14 @@
 ---
-date: '2027-01-15'
-title: 'HvNexus'
+date: '2027-03-15'
+title: 'Omni'
 github: ''
 tech:
   - Vue 3
   - Element Plus
-  - hono
-  - d1
-  - R2
-  - Sqlite
-  - Mysql
+  - pdfjs
+  - typescript
+  - rust
+  - tauri
 showInProjects: true
 ---
 
