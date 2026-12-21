@@ -75,8 +75,10 @@ export const skillList = [
   'JavaScript (ES6+)',
   'TypeScript',
   'Vue 3',
-  'Node.js',
+  'Nodejs',
   'Express',
-  'SQLite',
+  'Rust',
+  'Tauri',
   'MySQL',
+  'SQLite',
 ]

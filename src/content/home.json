@@ -124,6 +124,105 @@
   ],
   "worksProjects": [
     {
+      "date": "2026-12-04",
+      "title": "带盖八联排自动下料叠装设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/PRC/PRC.jpg",
+      "external": "",
+      "tech": [
+        "移栽下料模组",
+        "压合分离模组",
+        "包装打包模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>移栽笔对接注塑机，将带盖产品进行叠装并进行打包封袋</p>\n"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "多孔细胞小室熔膜焊接设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/cell-Chamber/Cell-Chamber.jpg",
+      "external": "",
+      "tech": [
+        "温控监控系统",
+        "压力检测与监控系统",
+        "张力自检与调节机构",
+        "多孔单焊自适应系统"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>通过自研焊框，通过桌面式可串联系统，实现对96孔细胞小室产品进行同时熔模焊接与切割</p>\n"
+    },
+    {
+      "date": "2026-07-03",
+      "title": "巢盒热封自动生产线",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/Cartridge/Cassette -Bottle-Nest.jpg",
+      "external": "",
+      "tech": [
+        "温控监控系统",
+        "压力检测与监控系统",
+        "多机种兼容系统",
+        "升降压合模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>通过对压力、温度、模具的设定与更换，实现对25种不同巢盒与封纸的热封效果，撕拉力与渗透效果满足品质出厂效果，可实现便捷易移动与多机种快速换型的量产功能</p>\n"
+    },
+    {
+      "date": "2026-05-06",
+      "title": "笔式注射器全自动下料装托设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/e-r-pen.jpeg.jpg",
+      "external": "",
+      "tech": [
+        "智能检测相机",
+        "4轴机械手",
+        "多治具切料模组",
+        "分距移栽模组",
+        "全自动料箱分离模组",
+        "输送移栽模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>对接笔式注射器组装线，全自动下料、检测、上托、入托、下料输送全自动设备</p>\n"
+    },
+    {
+      "date": "2026-03-20",
+      "title": "巢盒巢板全自动包装机",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/Cartridge/Cassette -Bottle-Nest.jpg",
+      "external": "",
+      "tech": [
+        "注塑机下料",
+        "ABB 6轴机械手",
+        "撑模热封模组",
+        "双工位双治具单头快换模块",
+        "真空模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>单台6轴机器人，对接2台不同注塑机，通过更换不同治具，实现对巢盒巢板的下料、装袋、抽真空、封袋、下料输送全站解决方案</p>\n"
+    },
+    {
+      "date": "2025-12-10",
+      "title": "四大件全自动组装设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/Four-Parts-Assembly.jpg",
+      "external": "",
+      "tech": [
+        "视觉检测",
+        "振动盘上料",
+        "PPU 移栽",
+        "基恩士位移检测",
+        "波斯特位移/扭力检测与监测"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>自动笔式注射器的笔身、笔帽、卡式瓶、药仓的四部件全自动组装，设备具备位移、扭力和压力检测与监测模块，具备审计追踪功能</p>\n"
+    },
+    {
       "date": "2025-10-12",
       "title": "细菌培养皿全自动包装机",
       "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/culture/bacterial-dish.jpeg",
@@ -418,6 +517,105 @@
     }
   ],
   "worksArchiveProjects": [
+    {
+      "date": "2026-12-04",
+      "title": "带盖八联排自动下料叠装设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/PRC/PRC.jpg",
+      "external": "",
+      "tech": [
+        "移栽下料模组",
+        "压合分离模组",
+        "包装打包模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>移栽笔对接注塑机，将带盖产品进行叠装并进行打包封袋</p>\n"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "多孔细胞小室熔膜焊接设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/cell-Chamber/Cell-Chamber.jpg",
+      "external": "",
+      "tech": [
+        "温控监控系统",
+        "压力检测与监控系统",
+        "张力自检与调节机构",
+        "多孔单焊自适应系统"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>通过自研焊框，通过桌面式可串联系统，实现对96孔细胞小室产品进行同时熔模焊接与切割</p>\n"
+    },
+    {
+      "date": "2026-07-03",
+      "title": "巢盒热封自动生产线",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/Cartridge/Cassette -Bottle-Nest.jpg",
+      "external": "",
+      "tech": [
+        "温控监控系统",
+        "压力检测与监控系统",
+        "多机种兼容系统",
+        "升降压合模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>通过对压力、温度、模具的设定与更换，实现对25种不同巢盒与封纸的热封效果，撕拉力与渗透效果满足品质出厂效果，可实现便捷易移动与多机种快速换型的量产功能</p>\n"
+    },
+    {
+      "date": "2026-05-06",
+      "title": "笔式注射器全自动下料装托设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/e-r-pen.jpeg.jpg",
+      "external": "",
+      "tech": [
+        "智能检测相机",
+        "4轴机械手",
+        "多治具切料模组",
+        "分距移栽模组",
+        "全自动料箱分离模组",
+        "输送移栽模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>对接笔式注射器组装线，全自动下料、检测、上托、入托、下料输送全自动设备</p>\n"
+    },
+    {
+      "date": "2026-03-20",
+      "title": "巢盒巢板全自动包装机",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/Cartridge/Cassette -Bottle-Nest.jpg",
+      "external": "",
+      "tech": [
+        "注塑机下料",
+        "ABB 6轴机械手",
+        "撑模热封模组",
+        "双工位双治具单头快换模块",
+        "真空模组"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>单台6轴机器人，对接2台不同注塑机，通过更换不同治具，实现对巢盒巢板的下料、装袋、抽真空、封袋、下料输送全站解决方案</p>\n"
+    },
+    {
+      "date": "2025-12-10",
+      "title": "四大件全自动组装设备",
+      "github": "https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/Four-Parts-Assembly.jpg",
+      "external": "",
+      "tech": [
+        "视觉检测",
+        "振动盘上料",
+        "PPU 移栽",
+        "基恩士位移检测",
+        "波斯特位移/扭力检测与监测"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>自动笔式注射器的笔身、笔帽、卡式瓶、药仓的四部件全自动组装，设备具备位移、扭力和压力检测与监测模块，具备审计追踪功能</p>\n"
+    },
     {
       "date": "2025-10-12",
       "title": "细菌培养皿全自动包装机",
@@ -821,22 +1019,43 @@
         "i18n"
       ],
       "html": "<p>Vue 3 + hono + d1 的开源软件授权平台，按机器指纹签发 RSA 签名的 .lic 授权文件，管理有效期、授权数量、吊销与备份</p>\n"
+    },
+    {
+      "title": "Library 开源图书馆",
+      "cover": "/images/code-featured/06-Library/cover.png",
+      "coverAvif": "/images/code-featured/06-Library/cover.avif",
+      "coverWebp": "/images/code-featured/06-Library/cover.webp",
+      "coverSmallAvif": "/images/code-featured/06-Library/cover-700.avif",
+      "coverSmallWebp": "/images/code-featured/06-Library/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GuohvLiu/library",
+      "tech": [
+        "Vue 3",
+        "Vite",
+        "TypeScript",
+        "Workers",
+        "Markdown"
+      ],
+      "html": "<p>Vue 3 + Vite + Workers 的纯静态图书馆，笔记与资料用 Markdown 写、构建时编译成 JSON，免登录也无数据库</p>\n"
     }
   ],
   "codeProjects": [
     {
-      "date": "2027-01-15",
-      "title": "HvNexus",
+      "date": "2027-03-15",
+      "title": "Omni",
       "github": "",
       "external": "",
       "tech": [
         "Vue 3",
         "Element Plus",
-        "hono",
-        "d1",
-        "R2",
-        "Sqlite",
-        "Mysql"
+        "pdfjs",
+        "typescript",
+        "rust",
+        "tauri"
       ],
       "company": "",
       "ios": "",
@@ -844,55 +1063,55 @@
       "html": "<p>免登录静态页面 + d1数据库 + R2存储 的个人作品导航，其中部分功能私用，不对外开发，个人可 clond 部署</p>\n"
     },
     {
-      "date": "2027-01-10",
-      "title": "CloudRein",
-      "github": "",
+      "date": "2027-02-10",
+      "title": "turtle",
+      "github": "https://github.com/GuohvLiu/turtle",
       "external": "",
       "tech": [
-        "hono",
-        "d1",
-        "R2",
-        "SQLite",
-        "Mysql",
-        "Vue 3"
+        "rust",
+        "tauri",
+        "vue3",
+        "element-plus",
+        "typescript",
+        "i18n",
+        "ocr"
       ],
       "company": "",
       "ios": "",
       "android": "",
-      "html": "<p>基于 www.cloudflare.com 的政策，手把手指导从注册域名 - 免费空间 - 免费数据库 - 国内外访问，实现白手党的成长之路</p>\n"
+      "html": "<p>基于 rust 自研开发的截图软件，鳄龟截图：截图、标注、识字、归档等涵盖主流全部功能及本地化部署 AI 功能</p>\n"
     },
     {
       "date": "2026-12-20",
-      "title": "CloudStrike",
-      "github": "",
+      "title": "Veranda",
+      "github": "https://github.com/GuohvLiu/veranda",
       "external": "",
       "tech": [
-        "hono",
-        "d1",
-        "R2",
-        "SQLite",
-        "Mysql"
+        "cloudflare-workers",
+        "vue 3",
+        "element-plus",
+        "i18n",
+        "typescript"
       ],
       "company": "",
       "ios": "",
       "android": "",
-      "html": "<p>基于 www.cloudflare.com 的后端 hono + d1 +R2 基座，可基于该后端基座实现免费服务器应用</p>\n"
+      "html": "<p>个人门户与站群监控。门户公开访问，控制台只留给管理员；跑在 Cloudflare Workers 上，不依赖数据库，登录使用Cloudflare的access</p>\n"
     }
   ],
   "codeArchiveProjects": [
     {
-      "date": "2027-01-15",
-      "title": "HvNexus",
+      "date": "2027-03-15",
+      "title": "Omni",
       "github": "",
       "external": "",
       "tech": [
         "Vue 3",
         "Element Plus",
-        "hono",
-        "d1",
-        "R2",
-        "Sqlite",
-        "Mysql"
+        "pdfjs",
+        "typescript",
+        "rust",
+        "tauri"
       ],
       "company": "",
       "ios": "",
@@ -900,39 +1119,40 @@
       "html": "<p>免登录静态页面 + d1数据库 + R2存储 的个人作品导航，其中部分功能私用，不对外开发，个人可 clond 部署</p>\n"
     },
     {
-      "date": "2027-01-10",
-      "title": "CloudRein",
-      "github": "",
+      "date": "2027-02-10",
+      "title": "turtle",
+      "github": "https://github.com/GuohvLiu/turtle",
       "external": "",
       "tech": [
-        "hono",
-        "d1",
-        "R2",
-        "SQLite",
-        "Mysql",
-        "Vue 3"
+        "rust",
+        "tauri",
+        "vue3",
+        "element-plus",
+        "typescript",
+        "i18n",
+        "ocr"
       ],
       "company": "",
       "ios": "",
       "android": "",
-      "html": "<p>基于 www.cloudflare.com 的政策，手把手指导从注册域名 - 免费空间 - 免费数据库 - 国内外访问，实现白手党的成长之路</p>\n"
+      "html": "<p>基于 rust 自研开发的截图软件，鳄龟截图：截图、标注、识字、归档等涵盖主流全部功能及本地化部署 AI 功能</p>\n"
     },
     {
       "date": "2026-12-20",
-      "title": "CloudStrike",
-      "github": "",
+      "title": "Veranda",
+      "github": "https://github.com/GuohvLiu/veranda",
       "external": "",
       "tech": [
-        "hono",
-        "d1",
-        "R2",
-        "SQLite",
-        "Mysql"
+        "cloudflare-workers",
+        "vue 3",
+        "element-plus",
+        "i18n",
+        "typescript"
       ],
       "company": "",
       "ios": "",
       "android": "",
-      "html": "<p>基于 www.cloudflare.com 的后端 hono + d1 +R2 基座，可基于该后端基座实现免费服务器应用</p>\n"
+      "html": "<p>个人门户与站群监控。门户公开访问，控制台只留给管理员；跑在 Cloudflare Workers 上，不依赖数据库，登录使用Cloudflare的access</p>\n"
     }
   ]
 }
